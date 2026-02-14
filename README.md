@@ -2,12 +2,12 @@
 
 During the day I teach aspiring game developers at [Howest - Digital Arts & Entertainment](www.digitalartsandentertainment.com).
 
-- Among others I teach the course [Programming 4](avadae.github.com/programming4) and [Group Projects](avadae.github.io/game-groupprojects)
+- Among others I teach the course [Programming 4](https://codeberg.org/avadev/programming4) and [Group Projects](avadae.github.io/game-groupprojects)
 
 During the evening I freelance on all kinds of projects.
 
 - I am the developer of the [Home Poker Tournament Manager](https://hptm.eu)
-- Currently I am contributing to [Time To Wake Up](https://store.steampowered.com/app/2509870/Time_To_Wake_Up/)
+- Currently I am contributing to [Time To Wake Up](https://store.steampowered.com/app/2509870/Time_To_Wake_Up/) and [Up Or Down](https://store.steampowered.com/app/3533080/Up_or_Down/)
 
 - Find my portfolio at [avadev.be](https://avadev.be)
 
