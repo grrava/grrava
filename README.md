@@ -1,8 +1,8 @@
 ## Hi all 👋
 
-During the day I teach aspiring game developers at [Howest - Digital Arts & Entertainment](www.digitalartsandentertainment.com).
+During the day I teach aspiring game developers at [Howest - Digital Arts & Entertainment](https://www.digitalartsandentertainment.be).
 
-- Among others I teach the course [Programming 4](https://codeberg.org/avadev/programming4) and [Group Projects](avadae.github.io/game-groupprojects)
+- Among others I teach the course [Programming 4](https://codeberg.org/avadev/programming4) and [Group Projects](https://gg.digitalartsandentertainment.be)
 
 During the evening I freelance on all kinds of projects.
 
